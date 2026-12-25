@@ -1,0 +1,53 @@
+:root {
+  /* Color Palette — Fresh Editorial Academy */
+  --color-bg: #f7f9f7;
+  --color-surface: #ffffff;
+  --color-surface-paper: #fcfbf7;
+  --color-surface-muted: #f1f5f3;
+
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
+  --color-primary-soft: #e6f7f4;
+  --color-primary-border: #99f6e4;
+
+  --color-accent: #b45309;
+  --color-accent-bright: #d97706;
+  --color-accent-soft: #fef3c7;
+  --color-accent-border: #fde68a;
+
+  --color-text: #1e293b;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
+
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-warn: #b45309;
+  --color-warn-soft: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  --color-info: #0369a1;
+  --color-info-soft: #e0f2fe;
+
+  /* Typography */
+  --font-sans: 'Inter', 'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 118, 110, 0.04);
+  --shadow-drawer: -8px 0 32px rgba(15, 23, 42, 0.12);
+
+  /* Spacing & Layout */
+  --header-height: 68px;
+  --container-max: 1360px;
+}
